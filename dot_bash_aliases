@@ -1,12 +1,8 @@
-alias eza='eza --icons'
-alias l='eza'
-alias la='eza -alo'
-alias ll='eza -lo'
-alias tree='eza -T'
+alias bat="batcat"
 
-alias _='cd -'
-alias ..='echo cd ..; cd ..'
+alias ls="eza --icons"
+alias ll="eza -l --octal-permissions --icons"
+alias la="eza -al --octal-permissions --icons"
+alias tree="eza -T --level=2 --icons"
 
-alias open='xdg-open . & disown'
-alias fedit='nvim $(fzf --preview="bat --color=always {}")'
-alias neofetch=fastfetch
+alias neofetch="fastfetch"
