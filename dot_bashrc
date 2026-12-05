@@ -65,3 +65,5 @@ eval "$(mise activate bash)"
 
 # Obligatory Neofetch
 neofetch
+
+# vim: ft=bash

@@ -2,3 +2,5 @@
 source ~/.vim/options.vim
 source ~/.vim/keybindings.vim
 source ~/.vim/theme.vim
+
+# vim: ft=vim

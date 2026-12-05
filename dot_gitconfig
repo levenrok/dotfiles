@@ -25,3 +25,5 @@
 [alias]
 diff-words = diff --color-words='[^[:space:]]|([[:alnum:]]|UTF_8_GUARD)+'
 unstage = restore --staged
+
+# vim: ft=gitconfig
