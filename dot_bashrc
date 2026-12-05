@@ -63,6 +63,12 @@ eval "$(zoxide init bash --cmd zd)"
 # Mise-En-Place
 eval "$(mise activate bash)"
 
+# Go
+export PATH="$PATH:$(go env GOPATH)/bin"
+
+# Nim
+export PATH="$PATH:$HOME/.nimble/bin"
+
 # Obligatory Neofetch
 neofetch
 
