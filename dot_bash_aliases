@@ -1,10 +1,10 @@
-alias bat="batcat"
+alias bat='batcat'
 
-alias ls="eza --icons"
-alias ll="eza -l --octal-permissions --icons"
-alias la="eza -al --octal-permissions --icons"
-alias tree="eza -T --level=2 --icons"
+alias els='eza --icons always'
+alias ell='els -l --octal-permissions'
+alias ela='els -al --octal-permissions'
+alias tree='els -T --level=2'
 
-alias neofetch="fastfetch"
+alias neofetch='fastfetch'
 
 # vim: ft=bash
