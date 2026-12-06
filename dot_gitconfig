@@ -1,5 +1,5 @@
 [core]
-    sshCommand = ssh -i ~/.ssh/git-remote -o IdentitiesOnly=yes
+    sshCommand = ssh -i ~/.ssh/github -o IdentitiesOnly=yes
 [user]
 	email = levenrok@proton.me
 	name = Leven Rochana
@@ -23,7 +23,7 @@
 [credential]
 	helper = store
 [alias]
-diff-words = diff --color-words='[^[:space:]]|([[:alnum:]]|UTF_8_GUARD)+'
-unstage = restore --staged
+	diff-words = diff --color-words='[^[:space:]]|([[:alnum:]]|UTF_8_GUARD)+'
+	unstage = restore --staged
 
 # vim: ft=gitconfig
