@@ -71,6 +71,9 @@ eval "$(zoxide init bash --cmd zd)"
 # Mise-En-Place
 eval "$(mise activate bash)"
 
+# Herdr
+eval "$(herdr completion bash)"
+
 # Go
 export PATH="$PATH:$(go env GOPATH)/bin"
 
