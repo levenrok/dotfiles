@@ -8,11 +8,12 @@ return {
             -- Systems Programming
             clangd = true,
             gopls = true,
+            nim_langserver = true,
 
             -- Web Development
             html = true,
             cssls = true,
-            ts_ls = true,
+            vtsls = true,
             tailwindcss = true
         }
 
