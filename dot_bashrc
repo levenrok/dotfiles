@@ -32,6 +32,13 @@ fi
 # Prompt
 PS1='[\033[1;32m\u@\h\033[0m:\033[1;34m\w\033[0m]\$ '
 
+# Default editor
+export VISUAL="zeditor --wait"
+export EDITOR="nvim"
+
+# Manual pager
+export MANPAGER="bat --plain --language=man"
+
 # Local binaries
 export PATH="$PATH:$HOME/.local/bin"
 
@@ -47,15 +54,13 @@ system_is_dark() {
 }
 
 setup_theme() {
-	system_is_dark
 	if system_is_dark; then
-		# bat
-		export BAT_THEME="tokyonight_night"
+		export BAT_THEME="Tokyonight Night"
 	else
-		# bat
-		export BAT_THEME="tokyonight_day"
+		export BAT_THEME="Tokyonight Day"
 	fi
 }
+setup_theme
 
 # Starship
 eval "$(starship init bash)"

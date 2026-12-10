@@ -1,5 +1,3 @@
-alias bat='batcat'
-
 alias els='eza --icons always'
 alias ell='els -l --octal-permissions'
 alias ela='els -al --octal-permissions'
