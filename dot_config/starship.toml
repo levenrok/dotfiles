@@ -42,16 +42,67 @@ style = "bold fg:#ff9e64 bg:#1d2230"
 format = '([$all_status$ahead_behind[](fg:#1d2230)]($style) )'
 style = "bold fg:#ff9e64 bg:#1d2230"
 
+[mise]
+disabled = false
+symbol = '󰭼 '
+format = 'on [[](fg:#1d2230) $symbol($health )[ ](fg:#1d2230)]($style)'
+style = 'bold fg:purple bg:#1d2230'
+healthy_symbol = 'OK'
+unhealthy_symbol = 'FAIL'
+
 [nix_shell]
 format = 'in [[░▒▓](fg:blue) $symbol$name$state [](fg:blue)]($style) '
 impure_msg = ''
 pure_msg = ' 󰏓'
 style = 'bold fg:blue bg:#1d2230'
 
+[package]
+format = 'is [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
+style = 'bold fg:208 bg:#1d2230'
+
 [c]
 symbol = " "
 format = 'using [[](fg:#1d2230) $symbol($version(-$name) )[ ](fg:#1d2230)]($style)'
 style = 'bold fg:149 bg:#1d2230'
+
+[cmake]
+symbol = " "
+format = 'via [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
+style = 'bold fg:blue bg:#1d2230'
+
+[gleam]
+symbol = " "
+format = 'using [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
+style = 'bold fg:#ffaff3 bg:#1d2230'
+
+[golang]
+symbol = " "
+format = 'using [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
+style = "bold fg:cyan bg:#1d2230"
+
+[lua]
+symbol = "󰢱 "
+format = 'using [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
+style = "bold fg:blue bg:#1d2230"
+
+[nim]
+symbol = " "
+format = 'using [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
+style = "bold fg:#ffe953 bg:#1d2230"
+
+[nodejs]
+format = 'using [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
+style = 'bold fg:green bg:#1d2230'
+
+[python]
+symbol = " "
+format = 'using [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
+style = 'bold fg:#ffd43b bg:#1d2230'
+
+[ruby]
+symbol = " "
+format = 'using [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
+style = "bold fg:#e0115f bg:#1d2230"
 
 [rust]
 symbol = "󱘗 "
@@ -62,44 +113,6 @@ style = 'bold fg:#c45508 bg:#1d2230'
 symbol = " "
 format = 'using [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
 style = 'bold fg:#f7a41d bg:#1d2230'
-
-[golang]
-symbol = " "
-format = 'using [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
-style = "bold fg:cyan bg:#1d2230"
-
-[python]
-symbol = " "
-format = 'using [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
-style = 'bold fg:#ffd43b bg:#1d2230'
-
-[lua]
-symbol = "󰢱 "
-format = 'using [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
-style = "bold fg:blue bg:#1d2230"
-
-[ruby]
-symbol = " "
-format = 'using [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
-style = "bold fg:#e0115f bg:#1d2230"
-
-[package]
-format = 'is [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
-style = 'bold fg:208 bg:#1d2230'
-
-[cmake]
-symbol = " "
-format = 'via [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
-style = 'bold fg:blue bg:#1d2230'
-
-[nodejs]
-format = 'using [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
-style = 'bold fg:green bg:#1d2230'
-
-[bun]
-symbol = " "
-format = 'using [[](fg:#1d2230) $symbol($version )[ ](fg:#1d2230)]($style)'
-style = 'bold fg:#fbf0df bg:#1d2230'
 
 [cmd_duration]
 disabled = true
