@@ -7,6 +7,11 @@ return {
             require("tokyonight").setup({
                 style = "night",
                 light_style = "day",
+                transparent = true,
+                styles = {
+                    sidebars = "transparent",
+                    floats = "transparent",
+                },
             })
             vim.cmd.colorscheme("tokyonight")
         end,
@@ -61,7 +66,7 @@ return {
                     command_palette = true,
                     long_message_to_split = true,
                     inc_rename = false,
-                    lsp_doc_border = false,
+                    lsp_doc_border = true,
                 },
             })
         end,
